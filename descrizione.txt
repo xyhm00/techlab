@@ -8,3 +8,14 @@ L&#39;obiettivo è valorizzare le competenze
 tecnologiche sviluppate dagli studenti.
 Salva entrambi i file.
 
+ATTIVITÀ PREVISTE
+- Esposizione di computer e periferiche.
+- Presentazione dei componenti hardware.
+- Dimostrazione di strumenti digitali.
+Crea inoltre un nuovo file denominato materiali.csv con il seguente contenuto:
+Codice,Dispositivo,Categoria,Quantita
+1,Computer desktop,Hardware,5
+2,Monitor,Periferiche,8
+3,Tastiera,Periferiche,10
+4,Mouse,Periferiche,10
+5,Arduino,Componenti elettronici,4
