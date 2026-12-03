@@ -1,0 +1,10 @@
+Inserisci il seguente contenuto:
+MOSTRA TECHLAB
+La mostra tecnologica nasce per presentare
+le attività svolte nel laboratorio di informatica.
+I visitatori potranno osservare componenti hardware,
+dispositivi elettronici e strumenti digitali.
+L&#39;obiettivo è valorizzare le competenze
+tecnologiche sviluppate dagli studenti.
+Salva entrambi i file.
+
